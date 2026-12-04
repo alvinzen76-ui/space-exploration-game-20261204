@@ -1,0 +1,1 @@
+Temporary placeholder file created only to make GitHub show the About sidebar on this empty repository. It will be deleted after the About metadata is set.
