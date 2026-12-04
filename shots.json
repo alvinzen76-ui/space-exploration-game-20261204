@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "query": "?shot=cover&seed=1"
+  },
+  {
+    "name": "2-chart.jpg",
+    "query": "?shot=chart&seed=1"
+  },
+  {
+    "name": "3-surface.jpg",
+    "query": "?shot=surface&seed=1"
+  },
+  {
+    "name": "4-drift.jpg",
+    "query": "?shot=drift&seed=1"
+  }
+]
