@@ -452,7 +452,7 @@ function applyShotModeDOM() {
     document.body.style.margin = '0';
     document.body.style.cursor = 'none';
     canvas.style.cursor = 'none';
-    for (const el of document.querySelectorAll('.title, .subtitle, .start-hint, .controls, #status')) {
+    for (const el of document.querySelectorAll('.title, .subtitle, .start-hint, .controls, #status, .touch-ui')) {
         el.style.display = 'none';
     }
     const container = canvas.parentElement;
