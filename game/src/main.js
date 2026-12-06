@@ -446,7 +446,26 @@ function frameLoop() {
 }
 
 // ---------- 截图模式 ----------
+function applyShotModeDOM() {
+    document.body.classList.add('shot-mode');
+    document.body.style.padding = '0';
+    document.body.style.margin = '0';
+    document.body.style.cursor = 'none';
+    canvas.style.cursor = 'none';
+    for (const el of document.querySelectorAll('.title, .subtitle, .start-hint, .controls, #status')) {
+        el.style.display = 'none';
+    }
+    const container = canvas.parentElement;
+    if (container) {
+        container.style.border = '0';
+        container.style.borderRadius = '0';
+        container.style.width = `${W}px`;
+        container.style.height = `${H}px`;
+    }
+}
+
 function runShot(name) {
+    applyShotModeDOM();
     // 扫描奖励、地表布局用 Math.random，截图时换成种子化随机保证可重现
     const rng = new Mulberry32(SEED * 7919 + 17);
     Math.random = () => rng.next();
